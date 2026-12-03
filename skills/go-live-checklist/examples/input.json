@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "backup",
+      "done": true
+    },
+    {
+      "id": "rollback",
+      "done": true
+    },
+    {
+      "id": "owner",
+      "done": true
+    }
+  ]
+}
